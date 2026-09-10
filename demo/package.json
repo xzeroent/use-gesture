@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "vite --port 4000 --host",
-    "build": "tsc && vite build",
+    "dev": "node init && vite --port 4000 --host",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
