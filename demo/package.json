@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "vite --port 4000 --host",
-    "build": "tsc && vite build",
+    "dev": "node init && vite --port 4000 --host",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -32,6 +32,6 @@
     "@vitejs/plugin-react": "^3.1.0",
     "typescript": "^5.2.2",
     "typescript-plugin-css-modules": "^5.0.1",
-    "vite": "^4.4.9"
+    "vite": "^6.4.4"
   }
 }
