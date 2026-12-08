@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "gatsby develop -H 0.0.0.0",
-    "build": "gatsby build",
+    "start": "node init && gatsby develop -H 0.0.0.0",
+    "build": "node init && gatsby build",
     "clean": "gatsby clean",
     "serve": "gatsby serve"
   },
