@@ -11,9 +11,9 @@
   },
   "scripts": {
     "postinstall": "husky install && preconstruct dev",
-    "build": "node init && preconstruct build",
+    "build": "preconstruct build",
     "watch": "preconstruct watch",
-    "dev": "node init && preconstruct dev",
+    "dev": "preconstruct dev",
     "validate": "preconstruct validate",
     "lint:full": "eslint packages/*/src",
     "lint": "pretty-quick --staged",
